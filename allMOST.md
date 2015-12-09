@@ -1,0 +1,1 @@
+The *allMOST* program was designed to extract photometry from subrasters stored in FITS files.
