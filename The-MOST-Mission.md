@@ -1,6 +1,6 @@
 Welcome to the MOST wiki!
 
-The Canadian-Space-Agency (CSA) MOST Mission is the launch and operations of a micro-satellite space platform that houses a 15-cm telescope to continuously observe stars.
+The Canadian-Space-Agency (CSA) MOST Mission is the launch and operations of a micro-satellite space platform that houses a 15-cm telescope to continuously observe stars.  The primary goals of the mission are to understand the interior structure and evolution of stars through variability, pulsations and asteroseismology and to study and measure fundamental properties of extrasolar planets through transits and star-planet interactions.
 
 MOST (Microvariability and Oscillations of Stars) was launched June 30, 2003 14:15 UTC, the satellite is still operational.  Although primary funding ended 9 September 2014 due to budget cuts operations still continues on a 'by-hire' basis.  If you wish to obtain observing time with MOST, or have inquires as to cost and availability please contact the Mission PI. 
 
